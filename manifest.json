@@ -1,15 +1,29 @@
 {
+  "id": "dompet-adit-elin",
   "name": "Dompet Adit & Elin",
   "short_name": "DompetAE",
+  "description": "Aplikasi pencatatan keuangan pribadi offline dengan fitur pos anggaran, multi-rekening, dan upload bukti transaksi.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#ece9e6",
   "theme_color": "#2f2c2b",
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["finance", "productivity"],
   "icons": [
     {
-      "src": "wisuda.jpg",
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
